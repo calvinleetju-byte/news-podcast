@@ -3,15 +3,16 @@
      xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
      xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>新闻思辨·每日五则</title>
+    <title>少年新知</title>
+    <itunes:subtitle>新闻思辨·每日五则</itunes:subtitle>
     <link>https://calvinleetju-byte.github.io/news-podcast/</link>
     <language>zh-cn</language>
     <copyright>内容取自公开报道，解读为原创</copyright>
-    <description>给 10–12 岁孩子的每日新闻播客。每天晚上五条：国内、国际、人文、科技、体育各一条，讲清发生了什么、为什么会这样，最后留一个可以一起讨论的问题。所有事实来自当天公开报道。</description>
-    <itunes:author>每日五则</itunes:author>
-    <itunes:summary>给 10–12 岁孩子的每日新闻播客。每天晚上五条：国内、国际、人文、科技、体育各一条，讲清发生了什么、为什么会这样，最后留一个可以一起讨论的问题。所有事实来自当天公开报道。</itunes:summary>
+    <description>《少年新知》是一档给 10–12 岁孩子的每日新闻播客，每晚五则：国内、国际、人文、科技、体育各一条，讲清发生了什么、为什么会这样，最后留一个可以一起讨论的问题。每期 5–10 分钟，每晚更新。所有事实来自当天公开报道。</description>
+    <itunes:author>少年新知</itunes:author>
+    <itunes:summary>《少年新知》是一档给 10–12 岁孩子的每日新闻播客，每晚五则：国内、国际、人文、科技、体育各一条，讲清发生了什么、为什么会这样，最后留一个可以一起讨论的问题。每期 5–10 分钟，每晚更新。所有事实来自当天公开报道。</itunes:summary>
     <itunes:owner>
-      <itunes:name>每日五则</itunes:name>
+      <itunes:name>少年新知</itunes:name>
       <itunes:email>calvin.lee.tju@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:image href="https://calvinleetju-byte.github.io/news-podcast/cover.jpg"/>
@@ -22,7 +23,7 @@
     <itunes:type>episodic</itunes:type>
     <image>
       <url>https://calvinleetju-byte.github.io/news-podcast/cover.jpg</url>
-      <title>新闻思辨·每日五则</title>
+      <title>少年新知</title>
       <link>https://calvinleetju-byte.github.io/news-podcast/</link>
     </image>
     <item>
