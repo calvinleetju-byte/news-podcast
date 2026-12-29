@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>新闻思辨·每日五则</title>
+    <link>https://calvinleetju-byte.github.io/news-podcast/</link>
+    <language>zh-cn</language>
+    <copyright>内容取自公开报道，解读为原创</copyright>
+    <description>给 10–12 岁孩子的每日新闻播客。每天晚上五条：国内、国际、人文、科技、体育各一条，讲清发生了什么、为什么会这样，最后留一个可以一起讨论的问题。所有事实来自当天公开报道。</description>
+    <itunes:author>每日五则</itunes:author>
+    <itunes:summary>给 10–12 岁孩子的每日新闻播客。每天晚上五条：国内、国际、人文、科技、体育各一条，讲清发生了什么、为什么会这样，最后留一个可以一起讨论的问题。所有事实来自当天公开报道。</itunes:summary>
+    <itunes:owner>
+      <itunes:name>每日五则</itunes:name>
+      <itunes:email>calvinleetju-byte@users.noreply.github.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://calvinleetju-byte.github.io/news-podcast/cover.jpg"/>
+    <itunes:category text="Kids &amp; Family">
+      <itunes:category text="Education"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <image>
+      <url>https://calvinleetju-byte.github.io/news-podcast/cover.jpg</url>
+      <title>新闻思辨·每日五则</title>
+      <link>https://calvinleetju-byte.github.io/news-podcast/</link>
+    </image>
+    <item>
+      <title>12月28日｜澜湄十年、古巴断交、帛书回家</title>
+      <link>https://calvinleetju-byte.github.io/news-podcast/episodes/2026-12-28.html</link>
+      <enclosure url="https://calvinleetju-byte.github.io/news-podcast/episodes/2026-12-28.mp3" length="2660688" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 23:50:00 +0800</pubDate>
+      <itunes:duration>0:07:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description><![CDATA[<p><strong>本期五则</strong></p><ul><li><strong>国内</strong>｜澜沧江—湄公河合作第五次领导人会议在桂林举行，六国发表《桂林宣言》，今年满十年。</li><li><strong>国际</strong>｜美军凌晨打击古巴哈瓦那港军事设施，古巴当天宣布与美国断交，联合国等多方谴责。</li><li><strong>人文</strong>｜流失美国 80 年的子弹库战国帛书第一卷回归，三卷合璧。</li><li><strong>科技</strong>｜《人工智能法（草案）》提请全国人大常委会初次审议，共 6 章 81 条。</li><li><strong>体育</strong>｜中国足协对青少年三大球运动会两起违规违纪开出罚单。</li></ul><p><strong>今日思辨小挑战</strong>：五条新闻都跟“规矩”有关——六国给一条河定规矩、国际法管国家、AI 要立法、球场讲赛风赛纪、文物回家靠谈判。用五句话讲给家人听，再画一张三栏表：规矩是谁定的 / 管着谁 / 违反了怎么办。</p><p>本期所有事实来自新华社、人民日报、央视《新闻联播》等公开报道；解读与提问为原创，不含虚构数据与引语。</p>]]></description>
+    </item>
+  </channel>
+</rss>
